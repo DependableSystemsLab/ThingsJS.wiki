@@ -20,19 +20,27 @@ The different programs or processes running on the nodes are referred to as the 
 
 ### Instances
 There can be multiple similar applications  applications running on the nodes which are called as the instances. 
-Example
-``function fibonacci(num){`
-  `var a = 1, b = 0, temp;`
 
-  `while (num >= 0){`
-    `temp = a;`
-    `a = a + b;`
-    `b = temp;`
-    `num--;`
-  `}`
+Example 
 
-  `return b;`
-`}``
+`function fibonacci(num){
+
+  var a = 1, b = 0, temp;
+
+  while (num >= 0){
+
+    temp = a;
+
+    a = a + b;
+
+    b = temp;
+
+    num--;
+
+  }
+
+  return b;
+}`
  There can be two different instances of the above code, which generates the fibonacci series running. This means that there are two instances of the fibonacci.js running on the IOT.
 ## Architecture
 
