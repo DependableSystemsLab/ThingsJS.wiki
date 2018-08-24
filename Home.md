@@ -52,6 +52,12 @@ An instance of the ThingsJS Runtime is present on every device and acts as a thi
 ### Communication
 The thingsjs uses MQTT pub/sub channels for communication between different IOT devices. The benefit of using pub/sub is that the devices do not need to be on the same network in order to be a part of a system. Any device can become a part of the system by subscribing to the channel.
 
+### File system
+The thingsjs platform as a part gives a distributed platform where the developer or the user can directly write the Javascript codes or applications that they want to run on the devices.
+
+## How does thingsjs work
+ On the distributed system, the user can create different applications such as a factorial.js file. AFter 
+
 
 
 
