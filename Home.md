@@ -1,17 +1,15 @@
-Welcome to the ThingsJS wiki!
-
 # Introduction
 A general-purpose framework for executing high-level edge applications on IoT devices. 
 
-## ## Before getting started
+## Before getting started
 
-# V8 Engine
+### V8 Engine
  The JavasScript virtual machine which enables javascript to be running on servers.
 
-# Languages used by IOT 
+### Languages used by IOT 
  In an IOT network for every task we use different languages and tools such as Python, node-js etc to perform diferent set of functions. 
 
-# Thingsjs
+### Thingsjs
  An environment that dynamically manages its execution over a set of heterogeneous devices through the ThingsJS Framework.
 
 
