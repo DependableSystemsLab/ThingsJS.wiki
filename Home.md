@@ -1,9 +1,9 @@
 Welcome to the ThingsJS wiki!
 
-### ## # # **# ThingsJS Introduction**
+# Introduction
 A general-purpose framework for executing high-level edge applications on IoT devices. 
 
-## Before getting started
+## ## Before getting started
 
 # V8 Engine
  The JavasScript virtual machine which enables javascript to be running on servers.
