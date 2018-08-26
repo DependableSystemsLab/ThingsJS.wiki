@@ -56,7 +56,9 @@ The thingsjs uses MQTT pub/sub channels for communication between different IOT 
 The thingsjs platform as a part gives a distributed platform where the developer or the user can directly write the Javascript codes or applications that they want to run on the devices.
 
 ## How does thingsjs work
- On the distributed system, the user can create different applications such as a factorial.js file. AFter 
+ The things-js platform takes your code and runs it on the nodes depending on the memory available. Every time a new application is evoked, the scheduler is called upon and it schedules the application instance depending on the memory available on the nodes.
+
+
 
 
 
