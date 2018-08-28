@@ -10,7 +10,7 @@ A general-purpose framework for executing high-level edge applications on IoT de
  In an IOT network for every task we use different languages and tools such as Python, node-js etc to perform diferent set of functions. 
 
 ### Thingsjs
- An environment that dynamically manages its execution over a set of heterogeneous devices through the ThingsJS Framework.
+ An environment that dynamically manages its execution over a set of heterogeneous devices through the ThingsJS Framework based on Javascript.
 
 ### Nodes
 The nodes in the IOT environment and in thingsjs framework refer to the different devices (virtual or otherwise) connected in the system. 
