@@ -40,7 +40,6 @@ function fibonacci(num){
  There can be two different instances of the above code, which generates the fibonacci series running. This means that there are two instances of the fibonacci.js running on the IOT.
 ## Architecture
 
-![](https://www.draw.io/#G1MRkticu56T-M0IeQmBnqIXuvxFHpHo2L)
 
 ### ThingsJS Manager
 The ThingsJS Manager is the center-piece of our system architecture,and manages the execution of all components across all devices.
